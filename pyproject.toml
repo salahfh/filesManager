@@ -3,10 +3,8 @@ name = "filesmanager"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-authors = [
-    { name = "Salah Eddine Saoud", email = "salah_fh@outlook.com" }
-]
-requires-python = ">=3.13"
+authors = [{ name = "Salah Eddine Saoud", email = "salah_fh@outlook.com" }]
+requires-python = ">=3.12"
 dependencies = []
 
 [project.scripts]
